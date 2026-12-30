@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حجوزاتي والحصص — إنجاز</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3429e66e6d7e2484===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#1A365D',
+        'brand-emerald': '#10B981',
+        'brand-gold': '#F59E0B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'gold': '#B45309',
+        'on-gold': '#FFFFFF',
+        'gold-container': '#FEF3C7',
+        'on-gold-container': '#78350F',
+        'sky': '#0369A1',
+        'on-sky': '#FFFFFF',
+        'sky-container': '#E0F2FE',
+        'on-sky-container': '#0C4A6E',
+        'light-primary': '#1A365D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24477A',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#785823',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDC',
+        'light-on-tertiary-container': '#291800',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EEEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#133155',
+        'dark-primary-container': '#1E3A5F',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DA',
+        'dark-on-secondary': '#273140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#EDBF7F',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#60410C',
+        'dark-on-tertiary-container': '#FFDDB2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col pb-[88px]">
+
+    <!-- App Header (Shared Shell) -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 40 40" class="w-8 h-8" fill="none" aria-hidden="true">
+            <path d="M6 12.5C6 11.4 6.9 10.5 8 10.5C12.2 10.5 16.5 12.2 20 15.2C23.5 12.2 27.8 10.5 32 10.5C33.1 10.5 34 11.4 34 12.5V28.5C34 29.6 33.1 30.5 32 30.5C27.5 30.5 23.2 31.8 20 34C16.8 31.8 12.5 30.5 8 30.5C6.9 30.5 6 29.6 6 28.5V12.5Z" stroke="#1A365D" stroke-width="2.4" stroke-linejoin="round"></path>
+            <path d="M10.5 24.5L16.5 18.5L21 22L29.5 12.5" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M25.5 12.5H29.5V16.5" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M20 5L21.3 8.2L24.5 9.5L21.3 10.8L20 14L18.7 10.8L15.5 9.5L18.7 8.2L20 5Z" fill="#F59E0B"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="font-headline text-title-lg text-light-primary leading-tight" data-design-text-token="title-lg">حجوزاتي والحصص</h1>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">متابعة الحصص وحالة الاحتجاز المالي</p>
+        </div>
+      </div>
+
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-sky-container text-on-sky-container font-label text-label-sm">
+        <span data-design-text-token="label-sm">ولي أمر / طالب</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Status Tabs -->
+      <section aria-label="تصنيف الحجوزات" class="grid grid-cols-3 gap-gutter-sm" id="booking-tabs">
+        <button type="button" data-tab="upcoming" aria-pressed="true" class="min-h-11 rounded-md bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">القادمة (2)</span>
+        </button>
+        <button type="button" data-tab="completed" aria-pressed="false" class="min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">المكتملة (1)</span>
+        </button>
+        <button type="button" data-tab="disputed" aria-pressed="false" class="min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">ملغاة / مراجعة</span>
+        </button>
+      </section>
+
+      <!-- Escrow Policy Reminder -->
+      <section aria-label="تأكيد إتمام الحصة" class="bg-success-container text-on-success-container rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+        <p class="text-body-sm text-pretty" data-design-text-token="body-sm">
+          بعد انتهاء الحصة، اضغط «تأكيد إتمام الحصة». تُحوَّل 90% من القيمة لمحفظة المدرس تلقائيًا بعد مرور فترة الاعتراض والشكاوى.
+        </p>
+      </section>
+
+      <!-- Bookings List: Upcoming -->
+      <section id="panel-upcoming" class="flex flex-col gap-gutter-md">
+
+        <!-- Booking Card 1 (Needs Completion Confirmation) -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAy-yKQ46MIwPgWnnSOos5lMTpheUPmT6KUwWop77gy9QpC4014CpqbjW756eCAj5SwuG3OK5glN9xw3hjVK3-cHhvrCxxpKXGR-xk4BaNyQASeMcc0xZyvSiHX4MGt21FooiUbsq0OjNCmmmyDKaFt-F8hTzrDYrEaaO39rPdSje6Rz2VF86bd-ZwRt7MlEFNSFZiSUPAicZEoTxyMsTsqMTdj82h-Ywy4DhihApqd10RFklvZ4AlHnVZH" alt="صورة أ. أحمد الشامي" class="w-12 h-12 rounded-md object-cover shrink-0 bg-light-surface-container" data-stitch-original-src="af44e82334714a15===../../images/avatar_tutor_ahmed.jpg">
+              <div>
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">أ. أحمد الشامي</h2>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">الرياضيات • حصة حضورية (حدة)</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-gold-container text-on-gold-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">بانتظار التأكيد</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-3 gap-gutter-sm py-gutter-sm border-y border-light-outline-variant text-center">
+            <div>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">الموعد</p>
+              <p class="font-headline text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">اليوم 4:00 م</p>
+            </div>
+            <div>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">المدة</p>
+              <p class="font-headline text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">60 دقيقة</p>
+            </div>
+            <div>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">قيد الاحتجاز</p>
+              <p class="font-headline text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">5,000 ريال</p>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-2 gap-gutter-sm">
+            <a href="../session-rating/SessionRating.html" class="min-h-11 rounded-md bg-light-primary text-light-on-primary font-headline text-label-lg flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-lg">تأكيد الإتمام</span>
+            </a>
+            <button type="button" class="min-h-11 rounded-md bg-light-error-container text-light-on-error-container font-headline text-label-lg flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">report</span>
+              <span data-design-text-token="label-lg">رفع اعتراض</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Booking Card 2 (Confirmed Upcoming) -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUQjz_RmFwMS0InimcbUoZ94hTG9RTLRDe7N3cRo9Kv82GZyYJXuQndJcERpH8ehe9rFkEl_ntwu-yzudd2W0mqsqpVBq3BQOQ_qR-52F0mn8vRg9Wu740W5lkYdiY5hzrQt0C9QqOZy3c9QDgA-m8Bulww8PMUQVC_RzgsG-TIZPzUcx2q1e6kGh1djDxDefyjfqIy091LsJzXimQoH1kJbKWtbn8vN7SRD2Fp6JFItBWCwj4xSaKaQZS" alt="صورة أ. سارة القحطاني" class="w-12 h-12 rounded-md object-cover shrink-0 bg-light-surface-container" data-stitch-original-src="8090db4263fb4d75===../../images/avatar_tutor_sara.jpg">
+              <div>
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">أ. سارة القحطاني</h2>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">اللغة الإنجليزية • عبر الإنترنت</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">مؤكدة</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-3 gap-gutter-sm py-gutter-sm border-y border-light-outline-variant text-center">
+            <div>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">الموعد</p>
+              <p class="font-headline text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">غدًا 5:30 م</p>
+            </div>
+            <div>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">المدة</p>
+              <p class="font-headline text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">60 دقيقة</p>
+            </div>
+            <div>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">قيد الاحتجاز</p>
+              <p class="font-headline text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">4,500 ريال</p>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-2 gap-gutter-sm">
+            <a href="../tutor-profile/TutorProfile.html" class="min-h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container font-headline text-label-lg flex items-center justify-center">
+              <span data-design-text-token="label-lg">تفاصيل المدرس</span>
+            </a>
+            <a href="../session-booking/SessionBooking.html" class="min-h-11 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-headline text-label-lg flex items-center justify-center">
+              <span data-design-text-token="label-lg">تعديل الموعد</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Bookings List: Completed (Hidden initially) -->
+      <section id="panel-completed" hidden class="flex flex-col gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnOYsx3biYwx4geJBduLPz11DU2qR_M4FvdskRs2jwKADDJ84_GB-brBin2a2JjlrOw8pWNwi6NUpPZLTr4M4w6claLuB9t3GzSeUDbf9mrqhPrsjOWzACUyUCUwpDX_C72FQHrAtY4p40mtlGw7S9VWFz3SKImjpSnrFgEI3eXYIE1xt_1vO52GZJbKaFG3o8RjEuQyaG-hU7F2NCKVQngfNouUfIAHg9w6ZvfcOwxkedsTo4-cH3zNrTO1E" alt="صورة أ. خالد العتيبي" class="w-12 h-12 rounded-md object-cover shrink-0 bg-light-surface-container" data-stitch-original-src="c109d23605a99ff4===../../images/avatar_tutor_khaled.jpg">
+              <div>
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">أ. خالد العتيبي</h2>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">العلوم والكيمياء • السبعين</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">مكتملة</span>
+            </span>
+          </header>
+          <p class="text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">تم تحويل 4,950 ريال (90%) لمحفظة المدرس بعد انتهاء فترة الاعتراض.</p>
+          <a href="../session-rating/SessionRating.html" class="min-h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container font-headline text-label-lg flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+            <span data-design-text-token="label-lg">تقييم الحصة</span>
+          </a>
+        </article>
+      </section>
+
+      <!-- Bookings List: Disputed / Cancelled (Hidden initially) -->
+      <section id="panel-disputed" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant" aria-hidden="true">verified_user</span>
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">لا توجد اعتراضات أو حجوزات ملغاة</h2>
+        <p class="text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">في حال وجود أي ملاحظة على حصة، يمكنك رفع اعتراض خلال فترة المراجعة لحماية المبلغ المدفوع.</p>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation (Shared Shell - حجزي Active) -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 max-w-[430px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs z-30">
+      <a href="../tutor-search/TutorSearch.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+        <span class="text-label-sm" data-design-text-token="label-sm">البحث</span>
+      </a>
+      <a href="MyBookings.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-primary font-headline">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+        <span class="text-label-sm" data-design-text-token="label-sm">حجزي</span>
+      </a>
+      <a href="../tutor-profile/TutorProfile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+        <span class="text-label-sm" data-design-text-token="label-sm">المفضلة</span>
+      </a>
+      <a href="../payment-wallet/PaymentWallet.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+        <span class="text-label-sm" data-design-text-token="label-sm">المحفظة</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('#booking-tabs button');
+      var panels = {
+        upcoming: document.getElementById('panel-upcoming'),
+        completed: document.getElementById('panel-completed'),
+        disputed: document.getElementById('panel-disputed')
+      };
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-tab');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-pressed', 'false');
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          });
+          tab.setAttribute('aria-pressed', 'true');
+          tab.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          Object.keys(panels).forEach(function (k) {
+            if (k === key) panels[k].removeAttribute('hidden');
+            else panels[k].setAttribute('hidden', '');
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

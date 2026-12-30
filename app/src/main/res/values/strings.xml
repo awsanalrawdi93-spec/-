@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">إنجاز</string>
+    <string name="brand_tagline">منصة المدرسين الخصوصيين الموثّقين في صنعاء</string>
+    <string name="brand_subtagline">تطبيق تعليمي • مدرسون موثّقون</string>
+    <string name="role_parent">ولي أمر</string>
+    <string name="role_student">طالب</string>
+    <string name="role_tutor">مدرس</string>
+    <string name="role_parent_student">ولي أمر / طالب</string>
+    <string name="city_sanaa">صنعاء • اليمن</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_bookings">حجزي</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_wallet">المحفظة</string>
+    <string name="currency_yer">ريال</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_notifications">الإشعارات</string>
+    <string name="action_favorite_add">إضافة للمفضلة</string>
+    <string name="action_favorite_remove">إزالة من المفضلة</string>
+    <string name="special_needs_disclaimer">توفّر المنصة مدرسين مؤهلين لدعم التعلم الفردي وتطوير المهارات، ولا تقدّم المنصة تشخيصًا أو علاجًا طبيًا. تبقى بيانات الطالب محمية بخصوصية تامة.</string>
+</resources>

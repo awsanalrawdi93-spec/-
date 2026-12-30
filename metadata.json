@@ -1,0 +1,6 @@
+{
+  "name": "إنجاز",
+  "description": "منصة المدرسين الخصوصيين الموثّقين في صنعاء — حجز آمن، دفع محمي بنظام الاحتجاز، ودعم الاحتياجات الخاصة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
